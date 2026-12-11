@@ -1,0 +1,8 @@
+improved/inputs/*.csv
+improved/inputs/*.txt
+improved/inputs/*.png
+improved/out/survey_*.csv
+*.pdf
+*.zip
+*.html
+__pycache__/

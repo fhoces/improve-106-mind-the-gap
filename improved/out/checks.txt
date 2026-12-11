@@ -1,0 +1,38 @@
+Checks of row 106 (Mind the Gap), walk of 2026-12-10
+
+Check 1. US raking targets: CPS April 2025 basic monthly public file, employed at work (PEMLR 1), age 18 to 67,
+final weight PWSSWGT (out/targets_us_cps2025.csv), against the CPS markers of Figure A.1 panel (a), PDF page 50,
+read off the raster image by pixel (out/figA1_us_ticks.csv; scale calibrated on the six gridlines, one
+percentage point is about 5.7 pixels). Rule: each cell within 1.5 percentage points.
+
+margin   cell                    ours  figure   diff  verdict   (all employed, diagnostic)
+age5     18-27                  18.12   18.23  -0.11  within    (18.04)
+age5     28-37                  24.30   24.18   0.12  within    (24.25)
+age5     38-47                  23.00   23.04  -0.04  within    (23.03)
+age5     48-57                  20.26   20.42  -0.16  within    (20.25)
+age5     58-67                  14.32   14.38  -0.06  within    (14.44)
+sex      men                    52.97   53.06  -0.09  within    (52.69)
+sex      women                  47.03   46.94   0.09  within    (47.31)
+educ2    low or medium          47.44   47.29   0.15  within    (47.35)
+educ2    high                   52.56   52.71  -0.15  within    (52.65)
+inc3     0-50,000               19.04   18.67   0.37  within    (19.11)
+inc3     50,000-100,000         30.07   30.31  -0.24  within    (29.99)
+inc3     100,000+               50.89   51.14  -0.25  within    (50.91)
+region4  Northeast              17.35   17.44  -0.09  within    (17.32)
+region4  Midwest                20.68   20.77  -0.09  within    (20.73)
+region4  South                  38.30   38.27   0.03  within    (38.15)
+region4  West                   23.68   23.66   0.02  within    (23.80)
+race4    Non-hispanic White     57.35   57.26   0.09  within    (57.39)
+race4    Non-hispanic Black     11.84   11.84  -0.00  within    (11.86)
+race4    Hispanic               20.64   20.77  -0.13  within    (20.52)
+race4    Other                  10.18   10.27  -0.09  within    (10.23)
+
+Result: 20 of 20 cells within 1.5 points; largest absolute difference 0.37 points; mean absolute difference 0.12.
+Diagnostic: with all employed (at work and absent) the mean absolute difference is 0.16.
+
+Check 2. Survey layout against Table A.1 (NBER text lines 1642 to 1673): not run, the survey data are
+unpublished. The code checks the US 2026 count (3,001) and the total (20,916) when given the data
+(code/02_quality.py --expect-table-a1).
+
+Main output (Figure 2, US bar 43.0): not checked, no data. Match rule if the data arrive: rounds to 43,
+or within 4 percent in levels (41.3 to 44.7); the rounding rule decides.

@@ -1,0 +1,87 @@
+margin,cell,share
+age5,18-27,18.122
+age5,28-37,24.302
+age5,38-47,22.995
+age5,48-57,20.26
+age5,58-67,14.321
+sex x age5,men x 18-27,9.389
+sex x age5,men x 28-37,13.14
+sex x age5,men x 38-47,12.233
+sex x age5,men x 48-57,10.722
+sex x age5,men x 58-67,7.483
+sex x age5,women x 18-27,8.733
+sex x age5,women x 28-37,11.162
+sex x age5,women x 38-47,10.762
+sex x age5,women x 48-57,9.538
+sex x age5,women x 58-67,6.839
+sex,men,52.967
+sex,women,47.033
+educ2,high,52.56
+educ2,low or medium,47.44
+sex x educ2,men x high,25.408
+sex x educ2,men x low or medium,27.559
+sex x educ2,women x high,27.152
+sex x educ2,women x low or medium,19.881
+educ6,1 no 12th grade,6.395
+educ6,2 high school,26.232
+educ6,3 some college,14.813
+educ6,4 associate,10.838
+educ6,5 bachelor,26.311
+educ6,6 graduate,15.411
+sex x educ6,men x 1 no 12th grade,4.042
+sex x educ6,men x 2 high school,15.952
+sex x educ6,men x 3 some college,7.565
+sex x educ6,men x 4 associate,5.35
+sex x educ6,men x 5 bachelor,13.017
+sex x educ6,men x 6 graduate,7.041
+sex x educ6,women x 1 no 12th grade,2.353
+sex x educ6,women x 2 high school,10.28
+sex x educ6,women x 3 some college,7.248
+sex x educ6,women x 4 associate,5.488
+sex x educ6,women x 5 bachelor,13.293
+sex x educ6,women x 6 graduate,8.37
+inc3,"0-50,000",19.039
+inc3,"100,000+",50.889
+inc3,"50,000-100,000",30.072
+sex x inc3,"men x 0-50,000",9.749
+sex x inc3,"men x 100,000+",27.415
+sex x inc3,"men x 50,000-100,000",15.804
+sex x inc3,"women x 0-50,000",9.291
+sex x inc3,"women x 100,000+",23.474
+sex x inc3,"women x 50,000-100,000",14.269
+region4,Midwest,20.677
+region4,Northeast,17.347
+region4,South,38.301
+region4,West,23.675
+sex x region4,men x Midwest,10.815
+sex x region4,men x Northeast,8.972
+sex x region4,men x South,20.354
+sex x region4,men x West,12.827
+sex x region4,women x Midwest,9.862
+sex x region4,women x Northeast,8.375
+sex x region4,women x South,17.947
+sex x region4,women x West,10.849
+race4,Hispanic,20.637
+race4,Non-hispanic Black,11.837
+race4,Non-hispanic White,57.348
+race4,Other,10.178
+sex x race4,men x Hispanic,11.548
+sex x race4,men x Non-hispanic Black,5.82
+sex x race4,men x Non-hispanic White,30.236
+sex x race4,men x Other,5.364
+sex x race4,women x Hispanic,9.089
+sex x race4,women x Non-hispanic Black,6.017
+sex x race4,women x Non-hispanic White,27.113
+sex x race4,women x Other,4.814
+partner,no partner,39.525
+partner,partner,60.475
+sex x partner,men x no partner,19.883
+sex x partner,men x partner,33.084
+sex x partner,women x no partner,19.642
+sex x partner,women x partner,27.391
+children,children,32.056
+children,no children,67.944
+sex x children,men x children,16.646
+sex x children,men x no children,36.321
+sex x children,women x children,15.411
+sex x children,women x no children,31.622

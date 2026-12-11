@@ -1,0 +1,16 @@
+Execution test on made-up files (MADE UP, FOR EXECUTION ONLY), run 2026-12-10. No number from them is kept.
+
+1. every script and switch finishes: passed
+2. the quality filters drop exactly the planted failing responses: passed
+3. raked weights meet every target margin in both waves (to 0.001 points): passed
+4. Group 2 weights unchanged by the awareness adjustment: passed
+5. the planted Group 1 shortfall in use at work shrinks after the adjustment: passed
+6. in Group 2, the raked share is closer to the planted population share than the unweighted one: passed
+7. the final weighted share lies within 3 points of the planted population share: passed
+8. the 2025 wave, all in the Group 1 order, moves toward the planted share after the adjustment: passed
+9. the Figure 2 table has one row per country with the 2026 count: passed
+
+Note: check 6 was narrowed to Group 2 after a first run in which the whole-wave version failed
+because two planted biases offset in the unweighted share; see the comment in test/run_test.py.
+
+Overall: passed
