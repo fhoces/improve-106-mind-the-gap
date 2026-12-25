@@ -5,8 +5,8 @@
 | Study | Mind the Gap: AI Adoption in Europe and the U.S. |
 | Authors | Alexander Bick, Adam Blandin, David J. Deming, Nicola Fuchs-Schündeln and Jonas Jessen, 2026 |
 | Version used | NBER Working Paper 34995, 2026 |
-| Census score before | 3 of 7: method described in detail, no code or data published |
-| Census score after | 4 of 7: code written by the census project, not run on the authors' data; mark "our code" (the US raking targets computed from public CPS data) |
+| Census score before | 4 of 7 since 24 December 2026: the authors' post at the Federal Reserve Bank of St. Louis lets readers download the numbers behind its main chart; no code published. It was 3 of 7 when this work was done |
+| Census score after | 4 of 7, the same as before: code written by the census project, not run on the authors' data; mark "our code" (the US raking targets computed from public CPS data) |
 | Date | 10 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan, code and checks), under the census project's improvement protocol |
 | Cost | 5.37 dollars at list prices (search, plan, code and checks) |
@@ -16,8 +16,13 @@ The paper's main output, Figure 2, reports that 43.0 percent of US workers used 
 and February 2026, from the authors' own survey, weighted to match the US workforce. The authors published neither the
 survey answers nor code. This repository adds code, written from the paper, for the whole US chain from the cleaned
 survey to the Figure 2 share, and computes the US weighting targets from the public Current Population Survey. Those
-targets match the CPS markers the paper draws in its Figure A.1 in 20 of 20 cells. The study moves from 3 to 4 of 7:
-code now exists, though it cannot be run on the survey until the authors share it.
+targets match the CPS markers the paper draws in its Figure A.1 in 20 of 20 cells. Code now exists,
+though it cannot be run on the survey until the authors share it.
+
+**The score does not move.** When this work was done, the study stood at 3 of 7, and the code raised it to 4. On 24 December
+2026 the census project raised the published score to 4, because the authors' post at the Federal Reserve Bank of St. Louis
+lets readers download the numbers behind its main chart. Code that cannot be run on the authors' data gives no more than 4,
+so the improvement no longer raises the score. The code did not change.
 
 ## 2. What the authors published
 The paper only. See `original/README.md`.
